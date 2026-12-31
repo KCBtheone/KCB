@@ -179,6 +179,92 @@ article p {
   font-size: 0.925rem;
 }
 
+.purchase-categories {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1rem;
+  margin-bottom: 0.65rem;
+}
+
+.purchase-categories button {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: #1772d0;
+  font: inherit;
+  cursor: pointer;
+}
+
+.purchase-categories button:hover {
+  text-decoration: underline;
+}
+
+.purchase-categories button[aria-pressed="true"] {
+  color: #111;
+  font-weight: 700;
+}
+
+.purchase-categories button:focus-visible {
+  outline: 2px solid #1772d0;
+  outline-offset: 3px;
+}
+
+.purchase-table {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  font-size: 0.925rem;
+  text-align: left;
+}
+
+.purchase-table th,
+.purchase-table td {
+  padding: 0.45rem 0.4rem;
+  border-bottom: 1px solid #e5e5e5;
+  vertical-align: middle;
+}
+
+.purchase-table th:first-child,
+.purchase-table td:first-child {
+  padding-left: 0;
+}
+
+.purchase-table th:last-child,
+.purchase-table td:last-child {
+  padding-right: 0;
+}
+
+.purchase-table .purchase-date {
+  width: 5rem;
+}
+
+.purchase-table .purchase-rating {
+  width: 4rem;
+}
+
+.purchase-table .purchase-times {
+  width: 3rem;
+}
+
+.purchase-title {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  min-width: 0;
+}
+
+.purchase-title img {
+  flex: 0 0 3rem;
+  width: 3rem;
+  height: 3.5rem;
+  object-fit: contain;
+}
+
+.purchase-title span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
 @media (max-width: 36rem) {
   main {
     padding: 1.75rem 1rem 2rem;
@@ -197,5 +283,32 @@ article p {
   article > img, .paper-thumbnail img {
     height: auto;
     max-height: 6rem;
+  }
+
+  .purchase-table th,
+  .purchase-table td {
+    padding-inline: 0.2rem;
+  }
+
+  .purchase-table .purchase-date {
+    width: 4.2rem;
+  }
+
+  .purchase-table .purchase-rating {
+    width: 3rem;
+  }
+
+  .purchase-table .purchase-times {
+    width: 2.5rem;
+  }
+
+  .purchase-title {
+    gap: 0.45rem;
+  }
+
+  .purchase-title img {
+    flex-basis: 2.5rem;
+    width: 2.5rem;
+    height: 3rem;
   }
 }

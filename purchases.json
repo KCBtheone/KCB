@@ -1,0 +1,868 @@
+[
+  {
+    "label": "Books",
+    "titleColumn": "Title",
+    "items": [
+      {
+        "title": "Mechanics of Robotic Manipulation",
+        "date": "2026-12-25",
+        "rating": "7-8",
+        "times": 1,
+        "cover": "images/purchases/books/mechanics-of-robotic-manipulation.webp"
+      },
+      {
+        "title": "Real-Time Rendering 4",
+        "date": "2026-12-19",
+        "rating": 7,
+        "times": 1,
+        "cover": "images/purchases/books/real-time-rendering-4.webp"
+      },
+      {
+        "title": "Polygon Mesh Processing",
+        "date": "2026-12-18",
+        "rating": 8,
+        "times": 2,
+        "cover": "images/purchases/books/polygon-mesh-processing.webp"
+      }
+    ]
+  },
+  {
+    "label": "Music",
+    "titleColumn": "title",
+    "items": [
+      {
+        "title": "The Montreux / Berlin Concerts",
+        "date": "2026-12-25",
+        "rating": 7,
+        "times": 1,
+        "cover": "images/purchases/music/the-montreux-berlin-concerts.webp"
+      },
+      {
+        "title": "In the Tradition, Vol. 1",
+        "date": "2026-12-24",
+        "rating": "7-8",
+        "times": 1,
+        "cover": "images/purchases/music/in-the-tradition-vol-1.webp"
+      },
+      {
+        "title": "Three Compositions of New Jazz",
+        "date": "2026-12-24",
+        "rating": "7-8",
+        "times": 1,
+        "cover": "images/purchases/music/three-compositions-of-new-jazz.webp"
+      },
+      {
+        "title": "Creative Orchestra Music 1976",
+        "date": "2026-12-24",
+        "rating": 8,
+        "times": 1,
+        "cover": "images/purchases/music/creative-orchestra-music-1976.webp"
+      },
+      {
+        "title": "Paris-Concert",
+        "date": "2026-12-23",
+        "rating": "7-8",
+        "times": 1,
+        "cover": "images/purchases/music/paris-concert.webp"
+      },
+      {
+        "title": "Intents and Purposes: The Jazz Artistry of Bill Dixon",
+        "date": "2026-12-23",
+        "rating": 7,
+        "times": 1,
+        "cover": "images/purchases/music/intents-and-purposes-the-jazz-artistry-of-bill-dixon.webp"
+      },
+      {
+        "title": "Sonny's Time Now",
+        "date": "2026-12-23",
+        "rating": "6-7",
+        "times": 1,
+        "cover": "images/purchases/music/sonny-s-time-now.webp"
+      },
+      {
+        "title": "Fire Music",
+        "date": "2026-12-23",
+        "rating": 7,
+        "times": 1,
+        "cover": "images/purchases/music/fire-music.webp"
+      },
+      {
+        "title": "The Topography of the Lungs",
+        "date": "2026-12-23",
+        "rating": 7,
+        "times": 1,
+        "cover": "images/purchases/music/the-topography-of-the-lungs.webp"
+      },
+      {
+        "title": "Globe Unity",
+        "date": "2026-12-23",
+        "rating": 7,
+        "times": 1,
+        "cover": "images/purchases/music/globe-unity.webp"
+      },
+      {
+        "title": "Black Stars",
+        "date": "2026-12-23",
+        "rating": 8,
+        "times": 1,
+        "cover": "images/purchases/music/black-stars.webp"
+      },
+      {
+        "title": "Conquistador",
+        "date": "2026-12-22",
+        "rating": "7-8",
+        "times": 1,
+        "cover": "images/purchases/music/conquistador.webp"
+      },
+      {
+        "title": "Jazz Advance",
+        "date": "2026-12-22",
+        "rating": "7-8",
+        "times": 1,
+        "cover": "images/purchases/music/jazz-advance.webp"
+      },
+      {
+        "title": "All This I Do For Glory",
+        "date": "2026-12-20",
+        "rating": 7,
+        "times": 1,
+        "cover": "images/purchases/music/all-this-i-do-for-glory.webp"
+      },
+      {
+        "title": "4 Visions",
+        "date": "2026-12-19",
+        "rating": "7-8",
+        "times": 2,
+        "cover": "images/purchases/music/4-visions.webp"
+      },
+      {
+        "title": "SORROW - a reimagining of Gorecki's 3rd Symphony",
+        "date": "2026-12-18",
+        "rating": 7,
+        "times": 1,
+        "cover": "images/purchases/music/sorrow-a-reimagining-of-gorecki-s-3rd-symphony.webp"
+      },
+      {
+        "title": "Cool Funeral Beer, Day 1 - the Creation of the Final Ancestor Shrine",
+        "date": "2026-12-18",
+        "rating": 8,
+        "times": 1,
+        "cover": "images/purchases/music/cool-funeral-beer-day-1-the-creation-of-the-final-ancestor-shrine.webp"
+      },
+      {
+        "title": "Bitter Funeral Beer",
+        "date": "2026-12-18",
+        "rating": "8-9",
+        "times": 2,
+        "cover": "images/purchases/music/bitter-funeral-beer.webp"
+      },
+      {
+        "title": "Live In Frankfurt 82",
+        "date": "2026-12-18",
+        "rating": "7-8",
+        "times": 1,
+        "cover": "images/purchases/music/live-in-frankfurt-82.webp"
+      },
+      {
+        "title": "Praise Drumming",
+        "date": "2026-12-17",
+        "rating": "7-8",
+        "times": 1,
+        "cover": "images/purchases/music/praise-drumming.webp"
+      },
+      {
+        "title": "Codona",
+        "date": "2026-12-17",
+        "rating": 7,
+        "times": 1,
+        "cover": "images/purchases/music/codona.webp"
+      },
+      {
+        "title": "Jubilee Varia",
+        "date": "2026-12-16",
+        "rating": "6-7",
+        "times": 1,
+        "cover": "images/purchases/music/jubilee-varia.webp"
+      },
+      {
+        "title": "Monoceros",
+        "date": "2026-12-15",
+        "rating": "7-8",
+        "times": 1,
+        "cover": "images/purchases/music/monoceros.webp"
+      },
+      {
+        "title": "身份的表演",
+        "date": "2026-12-15",
+        "rating": 6,
+        "times": 1,
+        "cover": "images/purchases/music/album-024.webp"
+      },
+      {
+        "title": "Quintessence 1973-4",
+        "date": "2026-12-14",
+        "rating": 8,
+        "times": 1,
+        "cover": "images/purchases/music/quintessence-1973-4.webp"
+      },
+      {
+        "title": "Karyōbin",
+        "date": "2026-12-14",
+        "rating": 8,
+        "times": 1,
+        "cover": "images/purchases/music/karyobin.webp"
+      },
+      {
+        "title": "暗流",
+        "date": "2026-12-14",
+        "rating": 7,
+        "times": 1,
+        "cover": "images/purchases/music/album-027.webp"
+      },
+      {
+        "title": "在这里停一下",
+        "date": "2026-12-14",
+        "rating": 6,
+        "times": 1,
+        "cover": "images/purchases/music/album-028.webp"
+      },
+      {
+        "title": "鸟鸟鸟 Bird and Reflections",
+        "date": "2026-12-14",
+        "rating": "7-8",
+        "times": 1,
+        "cover": "images/purchases/music/bird-and-reflections.webp"
+      },
+      {
+        "title": "晴朗",
+        "date": "2026-12-13",
+        "rating": 9,
+        "times": 7,
+        "cover": "images/purchases/music/album-030.webp"
+      },
+      {
+        "title": "NEU!",
+        "date": "2026-12-12",
+        "rating": 8,
+        "times": 1,
+        "cover": "images/purchases/music/neu.webp"
+      },
+      {
+        "title": "Faust IV",
+        "date": "2026-12-12",
+        "rating": 7,
+        "times": 1,
+        "cover": "images/purchases/music/faust-iv.webp"
+      },
+      {
+        "title": "LONG SEASON",
+        "date": "2026-12-11",
+        "rating": "6-7",
+        "times": 1,
+        "cover": "images/purchases/music/long-season.webp"
+      },
+      {
+        "title": "Legend",
+        "date": "2026-12-10",
+        "rating": "7-8",
+        "times": 1,
+        "cover": "images/purchases/music/legend.webp"
+      },
+      {
+        "title": "Mëkanïk Dëstruktïẁ Kömmandöh",
+        "date": "2026-12-10",
+        "rating": 9,
+        "times": 1,
+        "cover": "images/purchases/music/mekanik-destruktiw-kommandoh.webp"
+      },
+      {
+        "title": "Kãrtëhl",
+        "date": "2026-12-10",
+        "rating": 6,
+        "times": 1,
+        "cover": "images/purchases/music/kartehl.webp"
+      },
+      {
+        "title": "Dança Das Cabeças",
+        "date": "2026-12-07",
+        "rating": 7,
+        "times": 1,
+        "cover": "images/purchases/music/danca-das-cabecas.webp"
+      },
+      {
+        "title": "Open, To Love",
+        "date": "2026-12-07",
+        "rating": 8,
+        "times": 1,
+        "cover": "images/purchases/music/open-to-love.webp"
+      },
+      {
+        "title": "Life In Leipzig",
+        "date": "2026-12-06",
+        "rating": 8,
+        "times": 1,
+        "cover": "images/purchases/music/life-in-leipzig.webp"
+      },
+      {
+        "title": "Terje Rypdal",
+        "date": "2026-12-06",
+        "rating": 8,
+        "times": 1,
+        "cover": "images/purchases/music/terje-rypdal.webp"
+      },
+      {
+        "title": "Standards, Vol. 1",
+        "date": "2026-12-06",
+        "rating": 7,
+        "times": 1,
+        "cover": "images/purchases/music/standards-vol-1.webp"
+      },
+      {
+        "title": "Universal Syncopations",
+        "date": "2026-12-06",
+        "rating": "7-8",
+        "times": 1,
+        "cover": "images/purchases/music/universal-syncopations.webp"
+      },
+      {
+        "title": "THREE",
+        "date": "2026-12-05",
+        "rating": 7,
+        "times": 1,
+        "cover": "images/purchases/music/three.webp"
+      },
+      {
+        "title": "End To End",
+        "date": "2026-12-05",
+        "rating": "6-7",
+        "times": 1,
+        "cover": "images/purchases/music/end-to-end.webp"
+      },
+      {
+        "title": "Emerald Tears",
+        "date": "2026-12-05",
+        "rating": 7,
+        "times": 1,
+        "cover": "images/purchases/music/emerald-tears.webp"
+      },
+      {
+        "title": "Block Ice & Propane",
+        "date": "2026-12-05",
+        "rating": 7,
+        "times": 1,
+        "cover": "images/purchases/music/block-ice-propane.webp"
+      },
+      {
+        "title": "By Myself",
+        "date": "2026-12-05",
+        "rating": 7,
+        "times": 1,
+        "cover": "images/purchases/music/by-myself.webp"
+      },
+      {
+        "title": "Cello",
+        "date": "2026-12-05",
+        "rating": 7,
+        "times": 1,
+        "cover": "images/purchases/music/cello.webp"
+      },
+      {
+        "title": "Interventions",
+        "date": "2026-12-04",
+        "rating": 8,
+        "times": 1,
+        "cover": "images/purchases/music/interventions.webp"
+      },
+      {
+        "title": "One Cello X 16",
+        "date": "2026-12-04",
+        "rating": "7-8",
+        "times": 1,
+        "cover": "images/purchases/music/one-cello-x-16.webp"
+      },
+      {
+        "title": "Full Force",
+        "date": "2026-12-03",
+        "rating": "7-8",
+        "times": 1,
+        "cover": "images/purchases/music/full-force.webp"
+      },
+      {
+        "title": "Endless Days",
+        "date": "2026-12-03",
+        "rating": 8,
+        "times": 1,
+        "cover": "images/purchases/music/endless-days.webp"
+      },
+      {
+        "title": "Later That Evening",
+        "date": "2026-12-03",
+        "rating": 7,
+        "times": 1,
+        "cover": "images/purchases/music/later-that-evening.webp"
+      },
+      {
+        "title": "The Colours of Chloë",
+        "date": "2026-12-03",
+        "rating": "7-8",
+        "times": 1,
+        "cover": "images/purchases/music/the-colours-of-chloe.webp"
+      },
+      {
+        "title": "Kulture Jazz",
+        "date": "2026-12-02",
+        "rating": "7-8",
+        "times": 1,
+        "cover": "images/purchases/music/kulture-jazz.webp"
+      },
+      {
+        "title": "Heavy Spirits",
+        "date": "2026-12-02",
+        "rating": "7-8",
+        "times": 1,
+        "cover": "images/purchases/music/heavy-spirits.webp"
+      },
+      {
+        "title": "Levels And Degrees Of Light",
+        "date": "2026-12-02",
+        "rating": 6,
+        "times": 1,
+        "cover": "images/purchases/music/levels-and-degrees-of-light.webp"
+      },
+      {
+        "title": "Nonaah",
+        "date": "2026-12-02",
+        "rating": "7-8",
+        "times": 1,
+        "cover": "images/purchases/music/nonaah.webp"
+      },
+      {
+        "title": "我的心是油炸的蚕豆",
+        "date": "2026-12-01",
+        "rating": 8,
+        "times": 5,
+        "cover": "images/purchases/music/album-059.webp"
+      },
+      {
+        "title": "孤岛",
+        "date": "2026-12-01",
+        "rating": "4-5",
+        "times": 1,
+        "cover": "images/purchases/music/album-060.webp"
+      },
+      {
+        "title": "Fat Man And The Hard Blues",
+        "date": "2026-12-01",
+        "rating": 7,
+        "times": 1,
+        "cover": "images/purchases/music/fat-man-and-the-hard-blues.webp"
+      },
+      {
+        "title": "Live In New York",
+        "date": "2026-12-01",
+        "rating": "6-7",
+        "times": 1,
+        "cover": "images/purchases/music/live-in-new-york.webp"
+      },
+      {
+        "title": "Dogon A.D.",
+        "date": "2026-12-01",
+        "rating": "7-8",
+        "times": 1,
+        "cover": "images/purchases/music/dogon-a-d.webp"
+      },
+      {
+        "title": "New York, Fall 1974",
+        "date": "2026-12-01",
+        "rating": 7,
+        "times": 1,
+        "cover": "images/purchases/music/new-york-fall-1974.webp"
+      },
+      {
+        "title": "Solo Guitar Volume 1",
+        "date": "2026-12-01",
+        "rating": 7,
+        "times": 1,
+        "cover": "images/purchases/music/solo-guitar-volume-1.webp"
+      },
+      {
+        "title": "错误",
+        "date": "2026-11-30",
+        "rating": "7-8",
+        "times": 4,
+        "cover": "images/purchases/music/album-066.webp"
+      },
+      {
+        "title": "The All Seeing Eye",
+        "date": "2026-11-30",
+        "rating": 7,
+        "times": 1,
+        "cover": "images/purchases/music/the-all-seeing-eye.webp"
+      },
+      {
+        "title": "E.S.P.",
+        "date": "2026-11-30",
+        "rating": 7,
+        "times": 1,
+        "cover": "images/purchases/music/e-s-p.webp"
+      },
+      {
+        "title": "Switched-On Bach",
+        "date": "2026-11-30",
+        "rating": 7,
+        "times": 1,
+        "cover": "images/purchases/music/switched-on-bach.webp"
+      },
+      {
+        "title": "白皮书",
+        "date": "2026-11-28",
+        "rating": "5-6",
+        "times": 1,
+        "cover": "images/purchases/music/album-070.webp"
+      },
+      {
+        "title": "Glassworks",
+        "date": "2026-11-28",
+        "rating": 8,
+        "times": 1,
+        "cover": "images/purchases/music/glassworks.webp"
+      },
+      {
+        "title": "Quique",
+        "date": "2026-11-28",
+        "rating": 7,
+        "times": 1,
+        "cover": "images/purchases/music/quique.webp"
+      },
+      {
+        "title": "沙木黎",
+        "date": "2026-11-26",
+        "rating": "5-6",
+        "times": 1,
+        "cover": "images/purchases/music/album-073.webp"
+      },
+      {
+        "title": "你等着我回来",
+        "date": "2026-11-26",
+        "rating": 7,
+        "times": 1,
+        "cover": "images/purchases/music/album-074.webp"
+      },
+      {
+        "title": "Black Beings",
+        "date": "2026-11-25",
+        "rating": "7-8",
+        "times": 1,
+        "cover": "images/purchases/music/black-beings.webp"
+      },
+      {
+        "title": "Nation Time",
+        "date": "2026-11-25",
+        "rating": "7-8",
+        "times": 1,
+        "cover": "images/purchases/music/nation-time.webp"
+      },
+      {
+        "title": "再想想",
+        "date": "2026-11-25",
+        "rating": 5,
+        "times": 1,
+        "cover": "images/purchases/music/album-077.webp"
+      },
+      {
+        "title": "Seize the Rainbow",
+        "date": "2026-11-25",
+        "rating": 8,
+        "times": 1,
+        "cover": "images/purchases/music/seize-the-rainbow.webp"
+      },
+      {
+        "title": "Guitar",
+        "date": "2026-11-25",
+        "rating": 8,
+        "times": 1,
+        "cover": "images/purchases/music/guitar.webp"
+      },
+      {
+        "title": "Black Woman",
+        "date": "2026-11-25",
+        "rating": 8,
+        "times": 1,
+        "cover": "images/purchases/music/black-woman.webp"
+      },
+      {
+        "title": "Lanquidity",
+        "date": "2026-11-25",
+        "rating": "7-8",
+        "times": 1,
+        "cover": "images/purchases/music/lanquidity.webp"
+      },
+      {
+        "title": "Bar Kokhba",
+        "date": "2026-11-24",
+        "rating": 7,
+        "times": 1,
+        "cover": "images/purchases/music/bar-kokhba.webp"
+      },
+      {
+        "title": "Illusion Suite",
+        "date": "2026-11-23",
+        "rating": 7,
+        "times": 1,
+        "cover": "images/purchases/music/illusion-suite.webp"
+      },
+      {
+        "title": "The Earth Is Not a Cold Dead Place",
+        "date": "2026-11-23",
+        "rating": 6,
+        "times": 1,
+        "cover": "images/purchases/music/the-earth-is-not-a-cold-dead-place.webp"
+      },
+      {
+        "title": "Dusk",
+        "date": "2026-11-23",
+        "rating": "6-7",
+        "times": 1,
+        "cover": "images/purchases/music/dusk.webp"
+      },
+      {
+        "title": "The Sacrificial Code",
+        "date": "2026-11-22",
+        "rating": 7,
+        "times": 1,
+        "cover": "images/purchases/music/the-sacrificial-code.webp"
+      },
+      {
+        "title": "The Magic City",
+        "date": "2026-11-22",
+        "rating": 7,
+        "times": 1,
+        "cover": "images/purchases/music/the-magic-city.webp"
+      },
+      {
+        "title": "Thembi",
+        "date": "2026-11-22",
+        "rating": "6-7",
+        "times": 1,
+        "cover": "images/purchases/music/thembi.webp"
+      },
+      {
+        "title": "Le Mystere Des Voix Bulgares",
+        "date": "2026-11-22",
+        "rating": 7,
+        "times": 1,
+        "cover": "images/purchases/music/le-mystere-des-voix-bulgares.webp"
+      },
+      {
+        "title": "async - immersion 2023",
+        "date": "2026-11-22",
+        "rating": "6-7",
+        "times": 1,
+        "cover": "images/purchases/music/async-immersion-2023.webp"
+      },
+      {
+        "title": "Black Unity",
+        "date": "2026-11-22",
+        "rating": "7-8",
+        "times": 1,
+        "cover": "images/purchases/music/black-unity.webp"
+      },
+      {
+        "title": "BTTB",
+        "date": "2026-11-21",
+        "rating": 7,
+        "times": 1,
+        "cover": "images/purchases/music/bttb.webp"
+      },
+      {
+        "title": "Mountainscapes",
+        "date": "2026-11-12",
+        "rating": 7,
+        "times": 1,
+        "cover": "images/purchases/music/mountainscapes.webp"
+      },
+      {
+        "title": "La Masquerade Infernale",
+        "date": "2026-11-07",
+        "rating": "6-7",
+        "times": 1,
+        "cover": "images/purchases/music/la-masquerade-infernale.webp"
+      },
+      {
+        "title": "Wonderful Rainbow",
+        "date": "2026-11-07",
+        "rating": 7,
+        "times": 1,
+        "cover": "images/purchases/music/wonderful-rainbow.webp"
+      },
+      {
+        "title": "Xe",
+        "date": "2026-11-07",
+        "rating": 7,
+        "times": 1,
+        "cover": "images/purchases/music/xe.webp"
+      },
+      {
+        "title": "Love Cry",
+        "date": "2026-11-06",
+        "rating": "6-7",
+        "times": 1,
+        "cover": "images/purchases/music/love-cry.webp"
+      },
+      {
+        "title": "This Is Our Music",
+        "date": "2026-11-04",
+        "rating": "6-7",
+        "times": 1,
+        "cover": "images/purchases/music/this-is-our-music.webp"
+      },
+      {
+        "title": "Die Donnergötter",
+        "date": "2026-11-03",
+        "rating": 8,
+        "times": 1,
+        "cover": "images/purchases/music/die-donnergotter.webp"
+      },
+      {
+        "title": "The Ascension",
+        "date": "2026-11-02",
+        "rating": 8,
+        "times": 1,
+        "cover": "images/purchases/music/the-ascension.webp"
+      },
+      {
+        "title": "Conlon Nancarrow: Studies for Player Piano, Vol. I",
+        "date": "2026-11-01",
+        "rating": 7,
+        "times": 1,
+        "cover": "images/purchases/music/conlon-nancarrow-studies-for-player-piano-vol-i.webp"
+      },
+      {
+        "title": "EXPLORER SERIES: INDONESIA - Bali: Golden Rain",
+        "date": "2026-11-01",
+        "rating": 7,
+        "times": 1,
+        "cover": "images/purchases/music/explorer-series-indonesia-bali-golden-rain.webp"
+      },
+      {
+        "title": "Hard Normal Daddy",
+        "date": "2026-10-31",
+        "rating": 8,
+        "times": 1,
+        "cover": "images/purchases/music/hard-normal-daddy.webp"
+      },
+      {
+        "title": "Drukqs",
+        "date": "2026-10-31",
+        "rating": "6-8",
+        "times": 1,
+        "cover": "images/purchases/music/drukqs.webp"
+      },
+      {
+        "title": "European Echoes",
+        "date": "2026-10-31",
+        "rating": 7,
+        "times": 1,
+        "cover": "images/purchases/music/european-echoes.webp"
+      },
+      {
+        "title": "When Was That?",
+        "date": "2026-10-31",
+        "rating": "7-8",
+        "times": 1,
+        "cover": "images/purchases/music/when-was-that.webp"
+      },
+      {
+        "title": "OIL OF EVERY PEARL'S UN-INSIDES",
+        "date": "2026-10-31",
+        "rating": "6-7",
+        "times": 1,
+        "cover": "images/purchases/music/oil-of-every-pearl-s-un-insides.webp"
+      },
+      {
+        "title": "Live At The Village Vanguard",
+        "date": "2026-10-27",
+        "rating": 7,
+        "times": 1,
+        "cover": "images/purchases/music/live-at-the-village-vanguard.webp"
+      },
+      {
+        "title": "At the Golden Circle in Stockholm, Vol. 1 [live]",
+        "date": "2026-10-27",
+        "rating": 7,
+        "times": 1,
+        "cover": "images/purchases/music/at-the-golden-circle-in-stockholm-vol-1-live.webp"
+      },
+      {
+        "title": "At Slug's Saloon",
+        "date": "2026-10-27",
+        "rating": 8,
+        "times": 1,
+        "cover": "images/purchases/music/at-slug-s-saloon.webp"
+      },
+      {
+        "title": "Spirits Rejoice",
+        "date": "2026-10-25",
+        "rating": 8,
+        "times": 1,
+        "cover": "images/purchases/music/spirits-rejoice.webp"
+      },
+      {
+        "title": "Saudades",
+        "date": "2026-10-25",
+        "rating": "7-8",
+        "times": 1,
+        "cover": "images/purchases/music/saudades.webp"
+      },
+      {
+        "title": "Black Origami",
+        "date": "2026-10-25",
+        "rating": 8,
+        "times": 1,
+        "cover": "images/purchases/music/black-origami.webp"
+      },
+      {
+        "title": "Upon Reflection",
+        "date": "2026-10-24",
+        "rating": 8,
+        "times": 1,
+        "cover": "images/purchases/music/upon-reflection.webp"
+      },
+      {
+        "title": "千のナイフ",
+        "date": "2026-10-23",
+        "rating": 7,
+        "times": 1,
+        "cover": "images/purchases/music/album-114.webp"
+      },
+      {
+        "title": "Immunity",
+        "date": "2026-10-23",
+        "rating": 6,
+        "times": 1,
+        "cover": "images/purchases/music/immunity.webp"
+      },
+      {
+        "title": "The Astounding Eyes Of Rita",
+        "date": "2026-10-22",
+        "rating": 7,
+        "times": 1,
+        "cover": "images/purchases/music/the-astounding-eyes-of-rita.webp"
+      },
+      {
+        "title": "Cosmogramma",
+        "date": "2026-10-22",
+        "rating": "7-8",
+        "times": 1,
+        "cover": "images/purchases/music/cosmogramma.webp"
+      },
+      {
+        "title": "Permutation",
+        "date": "2026-10-21",
+        "rating": "8-9",
+        "times": 1,
+        "cover": "images/purchases/music/permutation.webp"
+      }
+    ]
+  }
+]

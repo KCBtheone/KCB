@@ -7,12 +7,13 @@
   <title>KCB</title>
   <link rel="stylesheet" href="styles.css">
   <script src="previews.js" defer></script>
+  <script src="purchases.js" defer></script>
 </head>
 <body>
   <main>
     <header class="profile">
       <h1>KCB</h1>
-      <p>I work on 3D reconstruction, measurement, and benchmarking. My current focus is parametric surface reconstruction and using Gaussian Splatting to reconstruct a field suited to geometry processing.</p>
+      <p>I work on 3D reconstruction, measurement, and benchmarking. I am interested in reconstructing representations that naturally possess the properties needed for real-world applications, and using them for geometry processing and related tasks.</p>
       <p class="profile-links email-links">
         <a href="mailto:kcbtheone@gmail.com">kcbtheone@gmail.com</a>
         <a href="mailto:20231002825@cug.edu.cn">20231002825@cug.edu.cn</a>
@@ -150,6 +151,15 @@
         <h3><a href="https://github.com/FreeCAD/FPA-grant-proposals/issues/135">Reverse Engineering for FreeCAD</a></h3>
         <p>With funding from the FreeCAD Project Association (FPA), I am developing an add-on/workbench to turn scan-derived surfaces into compact, editable B-rep models in FreeCAD.</p>
       </article>
+    </section>
+
+    <section aria-labelledby="purchases">
+      <h2 id="purchases">Purchases</h2>
+      <div class="purchase-categories" id="purchase-categories" role="group" aria-label="Purchase categories"></div>
+      <div id="purchase-content">
+        <p>Loading purchases…</p>
+      </div>
+      <noscript>JavaScript is required to display purchases.</noscript>
     </section>
   </main>
 </body>
